@@ -1,11 +1,11 @@
-go 1.25.8
+go 1.26.0
 
 use (
 	./cmd/lk
 	./cmd/lokol
+	./cmd/lokol-daemon
 	./cmd/lokol-mcp
 	./cmd/lokol-memory
-	./cmd/lokol-daemon
 	./liblokol
 	./tools/core_driver
 )

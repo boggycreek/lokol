@@ -1,6 +1,6 @@
 module github.com/boggycreek/lokol/cmd/lokol
 
-go 1.25.8
+go 1.26.0
 
 require github.com/boggycreek/lokol/liblokol v0.0.0
 
